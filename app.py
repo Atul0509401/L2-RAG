@@ -80,11 +80,10 @@ print("Vector Store Ready!")
 # ==============================
 
 llm = ChatGroq(
-    model="llama-3.1-8b-instant",
-    api_key=groq_api_key,
+    model="openai/gpt-oss-20b",
+    api_key=os.getenv("GROQ_API_KEY"),
     temperature=0
 )
-
 # ==============================
 # Prompt
 # ==============================
